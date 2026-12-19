@@ -1,4 +1,12 @@
-name: Build MOCORX PRO APK
+- name: - name: Accept Android licenses
+  run: yes | sdkmanager --licenses
+0
+Setup Android SDK
+  uses: android-actions/setup-android@v3
+
+- name: Accept Android licenses
+  run: yes | sdkmanager --licenses
+0name: Build MOCORX PRO APK
 
 on:
   workflow_dispatch:
